@@ -1,4 +1,5 @@
 # God's Number for 2x2x2-terningen
+Dette er til SOP 3.g HTX Mat/Prog nedenfor er  hordan man kører det desuden er der en "fil liste tabel" som står i Bilag i pdf'en der er bare gengivet her, fordi føler det giver mening at havde her. Den er både til linux/windows fordi ja det er java sjovt nok, på en god dag kan der være noget lærerigt, det er faktisk ik det værste kode jeg nogensinde har skrevet, men sådan det er heller ik det bedste, ingen docs i koden så held og lykke hvis der er nogle derude der overvejer at skrive i SOP med samme emne. Resten af readme er skrevet formalia prosa agtig som opgaven i sig selv er nyd det :)  
 
 Programmet beskriver 2x2x2-terningen som en permutationsgruppe og finder det største antal træk, der skal til for at løse den (God's Number = 11 i halvdrejningsmetrikken). Det bruger en fuld BFS gennem alle 3.674.160 stillinger, Kociembas tofasemetode med undergruppen H = ⟨U, R2, F2⟩ og en præcis sideklassemetode.
 
