@@ -1,0 +1,8 @@
+target/
+cp.txt
+results/*
+!results/.gitkeep
+*.class
+.DS_Store
+.idea/
+.vscode/
